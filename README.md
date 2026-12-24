@@ -1,10 +1,9 @@
-```markdown
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=CC7832&center=true&vCenter=true&width=900&lines=Gustavo+Jesus+%7C+Systems+Analyst;Backend+Development+%7C+Java+%26+Spring+Boot;REST+APIs+%7C+Microservices+%7C+Docker" alt="Apresentação animada">
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate,mysql,redis,docker,kubernetes,kafka,rabbitmq,swagger,git,github,githubactions,postman&perline=7" alt="Languages and Tools">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate,mysql,redis,docker,kubernetes,kafka,rabbitmq,git,github,githubactions,postman&perline=7" alt="Languages and Tools">
 </p>
 
 Meu foco como **Analista de Sistemas** está na construção de aplicações e soluções tecnológicas, com ênfase no desenvolvimento Back-end utilizando Java e Spring Boot. Trabalho com APIs REST, arquitetura de microsserviços e integração entre serviços, buscando desenvolver soluções bem estruturadas, eficientes e confiáveis.
@@ -15,19 +14,24 @@ Também busco ampliar meus conhecimentos em áreas complementares da TI, como **
 
 ## 🚀 Languages and Tools
 
-**Java**  
-Desenvolvimento com Java, aplicando orientação a objetos, Collections, Streams, tratamento de exceções e boas práticas de programação.
+**Java**
 
-**Backend Development**  
+Desenvolvimento com Java, aplicando Programação Orientada a Objetos, Collections, Streams API, tratamento de exceções, Design Patterns e princípios de arquitetura e design de software.
+
+**Backend Development**
+
 Construção de APIs REST com Spring Boot, arquitetura em camadas, microsserviços, integração entre serviços, Spring Security e autenticação baseada em tokens. Documentação de APIs com Swagger/OpenAPI e roteamento com API Gateway.
 
-**Databases**  
+**Databases**
+
 Modelagem e persistência de dados com MySQL, Redis, JPA/Hibernate e versionamento de banco de dados com Flyway.
 
-**Messaging & Integration**  
+**Messaging & Integration**
+
 Integração e comunicação assíncrona entre serviços utilizando Apache Kafka e RabbitMQ.
 
-**DevOps & Tools**  
+**DevOps & Tools**
+
 Conteinerização com Docker e Docker Compose, orquestração com Kubernetes, automação de pipelines CI/CD com GitHub Actions, versionamento com Git e GitHub e testes de APIs com Postman.
 
 ---
@@ -58,4 +62,3 @@ Conteinerização com Docker e Docker Compose, orquestração com Kubernetes, au
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=GustavoJ-dev&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
-```
